@@ -960,7 +960,7 @@ let en_1980_gr = [
 	{
 		pack : EN_1980_GR_PACK_7,
 		group : 'Soft Cell',
-		song : "Tainted Love"
+		song : "Tainted Love (1981)"
 	},
 	{
 		pack : EN_1980_GR_PACK_5,
@@ -1696,6 +1696,26 @@ let en_1980_gr = [
 		pack : EN_1980_GR_PACK_1,
 		group : 'Kiss',
 		song : "Lick It Up (1983)"
+	},
+	{
+		pack : EN_1980_GR_PACK_5,
+		group : 'Soft Cell',
+		song : "Sex Dwarf (1981)"
+	},
+	{
+		pack : EN_1980_GR_PACK_5,
+		group : 'Neoton Família',
+		song : "Marathon (1980)"
+	},
+	{
+		pack : EN_1980_GR_PACK_5,
+		group : 'Neoton Família',
+		song : "Don Quijote (1980)"
+	},
+	{
+		pack : EN_1980_GR_PACK_5,
+		group : 'Fantastique',
+		song : "Mama Told Me (1981)"
 	}
 ];
 
