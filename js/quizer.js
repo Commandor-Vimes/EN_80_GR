@@ -1716,6 +1716,21 @@ let en_1980_gr = [
 		pack : EN_1980_GR_PACK_5,
 		group : 'Fantastique',
 		song : "Mama Told Me (1981)"
+	},
+	{
+		pack : EN_1980_GR_PACK_5,
+		group : 'Bananarama',
+		song : "Cruel Summer (1983)"
+	},
+	{
+		pack : EN_1980_GR_PACK_5,
+		group : 'Bananarama',
+		song : "I Heard a Rumour (1987)"
+	},
+	{
+		pack : EN_1980_GR_PACK_5,
+		group : 'Bananarama',
+		song : "Love in the First Degree (1987)"
 	}
 ];
 
